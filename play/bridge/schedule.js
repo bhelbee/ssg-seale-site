@@ -13,5 +13,12 @@ window.BRIDGE_SCHEDULE = {
   "2026-12-24": [["RAIL", "ROAD", "SIDE"], ["PIG", "TAIL", "GATE"], ["QUICK", "SAND", "STORM"], ["CORK", "SCREW", "BALL"], ["DOG", "EAR", "MARK"]],
   "2026-12-25": [["HONEY", "BEE", "LINE"], ["PAD", "LOCK", "SMITH"], ["SLING", "SHOT", "GUN"], ["WILD", "LIFE", "STYLE"], ["SPEAR", "HEAD", "STRONG"]],
   "2026-12-26": [["TEA", "SPOON", "FEED"], ["CHECK", "POINT", "LESS"], ["PITCH", "FORK", "LIFT"], ["STAR", "DUST", "PAN"], ["PINE", "APPLE", "JACK"]],
-  "2026-12-27": [["BIRD", "HOUSE", "PLANT"], ["BOOK", "STORE", "ROOM"], ["SHOE", "STRING", "BEAN"], ["LADY", "BUG", "BEAR"], ["WALL", "FLOWER", "BED"]]
+  "2026-12-27": [["BIRD", "HOUSE", "PLANT"], ["BOOK", "STORE", "ROOM"], ["SHOE", "STRING", "BEAN"], ["LADY", "BUG", "BEAR"], ["WALL", "FLOWER", "BED"]],
+  "2026-12-28": [["RAIN", "DROP", "LET"], ["HEART", "BURN", "OUT"], ["FOOT", "NOTE", "BOOK"], ["BACK", "PACK", "HORSE"], ["WISH", "BONE", "YARD"]],
+  "2026-12-29": [["BIRTH", "PLACE", "MAT"], ["BED", "TIME", "LINE"], ["RAIN", "FALL", "OUT"], ["SKATE", "BOARD", "WALK"], ["CROSS", "WORD", "PLAY"]],
+  "2026-12-30": [["EGG", "SHELL", "FISH"], ["DOOR", "BELL", "HOP"], ["UNDER", "GROUND", "HOG"], ["SILK", "WORM", "HOLE"], ["FIRE", "TRAP", "DOOR"]],
+  "2026-12-31": [["PAN", "CAKE", "WALK"], ["SNOW", "MAN", "HOLE"], ["JUNK", "YARD", "STICK"], ["FLASH", "LIGHT", "HOUSE"], ["BLUE", "PRINT", "OUT"]],
+  "2027-01-01": [["BUTTER", "FLY", "WHEEL"], ["SUN", "SET", "BACK"], ["PASS", "PORT", "HOLE"], ["SNOW", "SHOE", "LACE"], ["TOUCH", "STONE", "WALL"]],
+  "2027-01-02": [["NEWS", "PAPER", "BACK"], ["HOME", "WORK", "SHOP"], ["SWEAT", "SHIRT", "TAIL"], ["GOLD", "FISH", "BOWL"], ["FOOT", "BRIDGE", "WORK"]],
+  "2027-01-03": [["TEA", "POT", "LUCK"], ["DAY", "DREAM", "LAND"], ["UP", "TOWN", "HOUSE"], ["HIGH", "WAY", "SIDE"], ["WHIRL", "POOL", "SIDE"]]
 };

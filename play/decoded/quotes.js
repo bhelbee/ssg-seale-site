@@ -41,5 +41,10 @@ window.DECODED_BANK = [
   { id: 'dq037', q: 'A little learning is a dangerous thing.', a: 'Alexander Pope' },
   { id: 'dq038', q: 'Early to bed and early to rise makes a man healthy, wealthy, and wise.', a: 'Benjamin Franklin' },
   { id: 'dq039', q: 'The early bird catches the worm.', a: 'Proverb' },
-  { id: 'dq040', q: 'Speak softly and carry a big stick; you will go far.', a: 'Theodore Roosevelt' }
+  { id: 'dq040', q: 'Speak softly and carry a big stick; you will go far.', a: 'Theodore Roosevelt' },
+  { id: 'dq041', q: '\'Tis better to have loved and lost than never to have loved at all.', a: 'Alfred, Lord Tennyson' },
+  { id: 'dq042', q: 'Hitch your wagon to a star.', a: 'Ralph Waldo Emerson' },
+  { id: 'dq043', q: 'A thing of beauty is a joy for ever.', a: 'John Keats' },
+  { id: 'dq044', q: 'This above all: to thine own self be true.', a: 'William Shakespeare' },
+  { id: 'dq045', q: 'All that glisters is not gold.', a: 'William Shakespeare' }
 ];
