@@ -1,0 +1,427 @@
+# Crossword words, one per line: ANSWER | clue
+# One word, letters only, 3 to 12 letters. Trivia answers in trivia.txt are used too.
+ACE | Top card in the deck
+ACHE | Dull, steady pain
+ACTOR | Person in a play
+ADD | Do some basic math
+AGE | Number of birthdays
+AIR | What fills a tire
+AISLE | Path between grocery shelves
+ALARM | It wakes you up
+ALE | Pub drink
+ANCHOR | It keeps a boat in place
+ANGEL | Tree topper with wings
+ANT | Picnic pest
+ANTENNA | Bug's feeler
+APE | Gorilla, for one
+APPLE | Fruit that keeps the doctor away
+APRON | Cook's cover-up
+ARCH | Curved doorway top
+AREA | Length times width
+ARM | Sleeve filler
+ARROW | Archer's need
+ART | Museum display
+ASH | What a campfire leaves behind
+ATLAS | Book of maps
+ATTIC | Room under the roof
+AUTUMN | Season of falling leaves
+AXE | Lumberjack's tool
+BACON | Breakfast strips
+BADGE | Sheriff's star
+BAGEL | Bread with a hole
+BAKER | One who makes bread
+BANANA | Fruit you peel
+BANJO | Bluegrass instrument
+BARN | Where cows sleep
+BAT | Flying mammal
+BEACH | Place for sandcastles
+BEAR | Winter hibernator
+BED | Place to sleep
+BEE | Honey maker
+BELL | It rings between classes
+BELT | It holds up your pants
+BIKE | Two-wheeler
+BINGO | Winner's shout in a numbers game
+BLANKET | Cozy bed cover
+BOOT | Shoe for the rain
+BOWL | Cereal holder
+BRAIN | Organ for thinking
+BREAD | Sandwich need
+BRIDGE | Way across a river
+BROOM | Tool for sweeping
+BRUSH | Painter's tool
+BUS | Ride to school
+BUTTER | Toast topper
+BUTTON | Shirt fastener
+CABIN | House in the woods
+CAKE | Birthday dessert
+CAMEL | Animal with a hump
+CAMERA | Photo taker
+CAMP | Sleep in a tent
+CANDLE | Wax light
+CANOE | Boat you paddle
+CAP | Baseball hat
+CARD | Deck part
+CARROT | Snowman's nose
+CASTLE | King's home
+CAVE | Bat's home
+CELERY | Crunchy green stalk
+CEREAL | Food that comes with a toy in the box
+CHAIR | Dining table seat
+CHALK | Stick for writing on a blackboard
+CHEESE | Pizza topping that stretches
+CHERRY | Sundae topper
+CHIMNEY | Santa's way in
+CIRCUS | Show with clowns and acrobats
+CLAM | Chowder ingredient
+CLOCK | It has hands and a face
+CLOUD | White shape in the sky
+CLOVER | Lucky plant when it has four leaves
+COAT | Winter wear
+COBRA | Hooded snake
+COCOA | Hot drink with marshmallows
+COIN | Vending machine need
+COMB | Hair neatener
+COMET | Icy space object with a tail
+COMPASS | It points north
+COOKIE | Chocolate chip treat
+CORAL | Reef material
+CORN | It grows on a cob
+COW | Milk giver
+CRAB | Beach animal that walks sideways
+CRAYON | Colorful wax stick
+CROWN | Queen's headwear
+CUP | Coffee holder
+CURTAIN | It rises to start a play
+DAD | Family man
+DAISY | Flower for "loves me, loves me not"
+DANCE | Move to music
+DART | Pointed pub game item
+DAWN | Start of the day
+DEER | Bambi, for one
+DEN | Lion's home
+DENTIST | Doctor for your teeth
+DESERT | Dry, sandy place
+DESK | Homework spot
+DICE | Board game cubes
+DINNER | Evening meal
+DOG | Fetching pet
+DONUT | Round fried treat
+DOOR | You knock on it
+DRAGON | Fire-breathing beast
+DREAM | Movie in your sleep
+DRUM | Instrument you hit
+DUCK | Bird that quacks
+DUST | Stuff under the bed
+EAR | Corn unit
+EARTH | Third rock from the sun
+EASEL | Painter's stand
+EAST | Where the sun rises
+EASY | Not hard
+EAT | Have a meal
+EEL | Snakelike fish
+EGG | Omelet need
+ELBOW | Arm joint
+ELF | Santa's helper
+ELK | Large deer
+EMPTY | Having nothing inside
+ENGINE | Part under the hood
+ERA | Long stretch of history
+ERASER | Pencil topper
+EXIT | Way out
+EYE | Needle's hole
+FAN | Cooling machine
+FARM | Place with a barn
+FEATHER | Bird's covering
+FENCE | It surrounds a yard
+FERRY | Boat that carries cars
+FIRE | Marshmallow roaster's need
+FLAG | It flies on a pole
+FLUTE | Woodwind held sideways
+FLY | Soup pest of old jokes
+FOG | Low cloud
+FORK | Utensil with tines
+FOSSIL | Dinosaur trace
+FOX | Sly animal
+FRIDAY | Last day of the school week
+FROG | Animal that says "ribbit"
+GARAGE | Car's room
+GARDEN | Place to grow vegetables
+GAS | Car fuel
+GATE | Airport boarding spot
+GEM | Precious stone
+GHOST | Sheet-wearing Halloween figure
+GINGER | Spice in gingerbread
+GLOVE | Baseball catcher's need
+GLUE | Sticky stuff
+GOAT | Animal that seems to eat anything
+GOLF | Game with 18 holes
+GOOSE | Duck, duck, ____
+GRAPE | Future raisin
+GRASS | Lawn cover
+GUM | Bubble maker
+GYM | Place to work out
+HAIR | Barber's concern
+HAM | Pig meat
+HAMMER | Nail hitter
+HAMSTER | Pet that runs in a wheel
+HARP | Angel's instrument
+HAT | Magician's rabbit holder
+HAY | Horse's food
+HELMET | Biker's head protector
+HEN | Egg layer
+HILL | What Jack and Jill went up
+HIVE | Bee's home
+HOME | There's no place like it
+HOOK | Captain with a crocodile problem
+HORSE | Cowboy's ride
+HOTEL | Traveler's place to sleep
+HUG | Warm embrace
+ICE | Cold cubes
+ICICLE | Winter roof hanger
+IDEA | Light bulb over your head
+INK | Pen filler
+INN | Small hotel
+ISLAND | Land with water all around
+ITCH | Reason to scratch
+IVY | Climbing plant
+JACKET | Light coat
+JAM | Toast spread
+JAR | Pickle holder
+JELLY | Peanut butter's partner
+JET | Fast plane
+JOKE | Comedian's line
+JUDGE | Person with a gavel
+JUGGLE | Keep three balls in the air
+JUICE | Orange breakfast drink
+KAYAK | Boat spelled the same both ways
+KETTLE | Tea maker's need
+KEY | Lock opener
+KING | Checkers piece that can move backward
+KITE | Toy for a windy day
+KITTEN | Young cat
+KNIGHT | Chess piece shaped like a horse
+KNOT | Shoelace problem
+LADDER | Set of rungs
+LADYBUG | Red insect with black spots
+LAKE | Fishing spot
+LAMB | Mary's little pet
+LAMP | Genie's home
+LAP | One trip around the track
+LAUGH | Joke's goal
+LEAF | Rake target
+LEG | Table support
+LEMON | Sour yellow fruit
+LETTUCE | Salad base
+LIBRARY | Place to borrow books
+LID | Jar top
+LIGHTNING | Flash before the thunder
+LIP | Edge of a cup
+LIZARD | Gecko, for one
+LLAMA | Woolly animal from the Andes
+LOG | Fireplace need
+MAGNET | Fridge door decoration
+MAP | Treasure hunter's guide
+MASK | Halloween wear
+MEDAL | Olympic prize
+MELON | Honeydew, for one
+MILK | Cookie's partner
+MIRROR | It shows your reflection
+MITTEN | Glove without fingers
+MOON | Night light in the sky
+MOOSE | Animal with giant antlers
+MOP | Floor cleaner
+MOTH | Insect drawn to a porch light
+MOUSE | Computer clicker
+MUD | Pig's playground
+MUFFIN | Blueberry breakfast treat
+MUG | Coffee cup
+MUSIC | DJ's offering
+NAP | Short sleep
+NECK | Giraffe's long feature
+NEEDLE | Hard thing to find in a haystack
+NEST | Bird's home
+NET | Tennis court divider
+NEWT | Small salamander
+NIGHT | Time for stars
+NOODLE | Piece of ramen
+NOON | When both clock hands point up
+NORTH | Compass direction
+NOSE | Rudolph's bright feature
+NURSE | Hospital worker
+NUT | Squirrel's snack
+OAK | Acorn's tree
+OAR | Rowboat need
+OASIS | Green spot in a desert
+OAT | Granola grain
+OCEAN | Whale's home
+OFFICE | Workplace
+OIL | Salad dressing base
+ORANGE | Fruit that's also a color
+ORCHARD | Apple-picking place
+OTTER | River animal that floats on its back
+OVEN | Pizza cooker
+OWL | Bird that hoots
+OYSTER | Pearl maker
+PAINT | Artist's need
+PAJAMAS | Sleepwear
+PANTS | Clothes with two legs
+PARACHUTE | Skydiver's need
+PARK | Place with swings
+PARROT | Bird that can talk
+PASTA | Spaghetti, for one
+PEA | Pod item
+PEACH | Fuzzy fruit
+PEANUT | Ballpark snack in a shell
+PEAR | Fruit shaped like a light bulb
+PEN | It runs out of ink
+PENCIL | Tool with a number 2 lead
+PEPPER | Salt's partner
+PET | Dog or cat
+PIE | Dessert with a crust
+PIG | Curly-tailed animal
+PILLOW | Head rest
+PILOT | Cockpit worker
+PIRATE | Treasure hunter with an eye patch
+PIZZA | Food sold by the slice
+PLANET | Mars or Venus
+POCKET | Place for keys
+POND | Duck's swimming spot
+PONY | Small horse
+POPCORN | Movie snack
+POT | Soup cooker
+POTATO | French fry source
+PRETZEL | Twisted, salty snack
+PUMPKIN | Jack-o'-lantern
+PUPPY | Young dog
+PUZZLE | You're solving one
+QUEEN | Most powerful chess piece
+QUILT | Blanket made of patches
+QUIZ | Short test
+RACCOON | Masked trash raider
+RACE | Contest of speed
+RADIO | Car music source
+RAFT | Huck Finn's ride
+RAIN | Reason for an umbrella
+RAKE | Leaf gatherer
+RAT | Lab animal
+RIB | Chest bone
+RING | Finger jewelry
+RIVER | The Mississippi, for one
+ROAD | Way to drive
+ROBOT | Mechanical helper
+ROCKET | Ride to space
+ROOF | Top of a house
+ROOSTER | Farm alarm clock
+ROPE | Tug-of-war need
+ROSE | Valentine's Day flower
+RUG | Floor cover
+SADDLE | Horse rider's seat
+SAIL | Wind catcher on a boat
+SALAD | Dish with dressing
+SALT | Ocean water ingredient
+SAND | Beach cover
+SANDWICH | Food between slices of bread
+SAW | Tree-cutting tool
+SCARF | Neck warmer
+SCHOOL | Group of fish
+SCISSORS | They beat paper
+SEA | Pirate's workplace
+SEAL | Animal that claps its flippers
+SEED | Garden starter
+SHEEP | Things to count at bedtime
+SHELL | Turtle's home
+SHIP | Captain's vessel
+SHOE | It has a tongue but can't talk
+SINK | Place to wash dishes
+SKATE | Move across the ice
+SKI | Go downhill in the snow
+SKUNK | Smelly striped animal
+SKY | Kite's place
+SLED | Snow day ride
+SLEEP | Eight hours, ideally
+SLOTH | Slow tree-dweller
+SMILE | Say "cheese!" result
+SNAIL | Slow animal with a shell
+SNAKE | Animal with no legs
+SNOW | White winter fall
+SOAP | Bubbly cleaner
+SOCK | Item that vanishes in the dryer
+SOFA | Living room seat
+SOUP | Dish you eat with a spoon
+SPOON | Fork's partner
+SPRING | Season after winter
+SQUIRREL | Bushy-tailed nut hider
+STAR | Twinkling thing
+STOVE | Where you boil water
+STRAW | Milkshake sipper
+SUGAR | Cotton candy ingredient
+SUMMER | Season for swimming
+SUN | Center of our solar system
+SUNSET | Colorful end to the day
+SWAN | Ugly duckling, later
+SWING | Playground seat
+TABLE | Dinner spot
+TACO | Tuesday food
+TAIL | Dog's wagger
+TAXI | Yellow city car
+TEA | Drink made with a bag
+TEACHER | Classroom leader
+TEN | Perfect score
+TENT | Camper's shelter
+THUMB | Hitchhiker's signal
+THUNDER | Storm's boom
+TICKET | Concert need
+TIE | Even score
+TOAD | Bumpy-skinned hopper
+TOE | Sock filler
+TOOTH | Item left under a pillow
+TOWEL | Pool day need
+TOY | Santa's delivery
+TRACTOR | Farmer's vehicle
+TRAIN | It runs on tracks
+TREE | Forest member
+TROPHY | Winner's cup
+TRUCK | Pickup, for one
+TRUMPET | Brass instrument with three valves
+TUBA | Biggest brass instrument
+TUNNEL | Road through a mountain
+TURTLE | Winner of a race with a hare
+TWIN | One of two alike
+UMBRELLA | Rainy day need
+UMPIRE | One who calls balls and strikes
+UNCLE | Dad's brother
+VAN | Mover's vehicle
+VASE | Flower holder
+VEST | Top with no sleeves
+VET | Pet doctor
+VOLCANO | Mountain that can erupt
+WAFFLE | Breakfast with square pockets
+WAGON | Little red toy to pull
+WAND | Wizard's stick
+WASP | Stinging insect
+WATCH | Clock on your wrist
+WAVE | Surfer's need
+WEB | Spider's work
+WEST | Where the sun sets
+WHALE | Biggest thing in the sea
+WHEEL | Car's round part
+WHISTLE | Referee's need
+WIG | Fake hair
+WIND | Kite flyer's need
+WINDOW | It lets in light
+WINTER | Snowy season
+WOLF | Animal that howls at the moon
+WOOL | Sheep's coat
+WORM | Early bird's prize
+YAK | Shaggy Himalayan animal
+YARD | Three feet
+YARN | Knitter's need
+YAWN | Sleepy sign
+YEAR | Twelve months
+YOGA | Exercise on a mat
+YOYO | Toy that goes up and down on a string
+ZEBRA | Striped animal
+ZERO | Nothing at all
+ZIPPER | Jacket closer
+ZOO | Place to see giraffes and lions

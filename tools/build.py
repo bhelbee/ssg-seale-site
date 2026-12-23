@@ -142,6 +142,26 @@ page('index.html', 'SSG Seale | Board prep, cyber training and daily puzzles',
         <p class="muted">Board study: five questions, 30 seconds each, with the source for every answer.</p>
         <a class="btn btn-outline push" style="align-self: flex-start" href="/play/hotseat/">Take the Hot Seat</a>
       </div>
+      <div class="card">
+        <h3>Crossword</h3>
+        <p class="muted">Small, medium or large. Pick the one that fits your break.</p>
+        <a class="btn btn-outline push" style="align-self: flex-start" href="/play/crossword/">Fill in the grid</a>
+      </div>
+      <div class="card">
+        <h3>Tailspin</h3>
+        <p class="muted">Chain trivia: each answer starts with the last letter of the one before.</p>
+        <a class="btn btn-outline push" style="align-self: flex-start" href="/play/tailspin/">Start the chain</a>
+      </div>
+      <div class="card">
+        <h3>Ice Slide</h3>
+        <p class="muted">Slide SSG Seale across the ice and grab every fish in the fewest slides.</p>
+        <a class="btn btn-outline push" style="align-self: flex-start" href="/play/iceslide/">Hit the ice</a>
+      </div>
+      <div class="card">
+        <h3>Tenfold</h3>
+        <p class="muted">Split the whole board into groups that each add up to 10.</p>
+        <a class="btn btn-outline push" style="align-self: flex-start" href="/play/tenfold/">Make some tens</a>
+      </div>
     </div>
   </section>
   <section class="callout">
@@ -578,6 +598,110 @@ page('play/decoded/index.html', 'Decoded | Daily cryptogram | SSG Seale',
 <script src="/play/decoded/schedule.js"></script>
 <script src="/play/decoded/decoded.js"></script>
 """, current='/#play', extra_head='<link rel="stylesheet" href="/play/bridge/bridge.css"><link rel="stylesheet" href="/play/decoded/decoded.css">')
+
+# ---------- Tailspin, Ice Slide, Tenfold, Crossword ----------
+GAME_CSS = '<link rel="stylesheet" href="/play/bridge/bridge.css"><link rel="stylesheet" href="/play/shared/games.css">'
+def game(slug, title, tagline, desc, body, scripts, css=GAME_CSS):
+    tags = ''.join(f'<script src="{s}"></script>\n' for s in ['/play/shared/daily.js'] + scripts)
+    page(f'play/{slug}/index.html', f'{title} | {tagline} | SSG Seale', desc, body + tags, current='/#play', extra_head=css)
+
+game('tailspin', 'Tailspin', 'Daily chain trivia', 'Five trivia questions. Each answer starts with the last letter of the one before it.', """
+<main class="bridge-wrap">
+  <div class="bridge-top"><h1>Tailspin</h1><p id="ts-date" class="bridge-date"></p></div>
+  <div id="ts-dots" class="dots" aria-hidden="true"></div>
+  <section id="ts-play" class="dp-panel">
+    <p class="bridge-help" style="text-align: center">Question <span id="ts-num">1</span> of 5</p>
+    <h2 id="ts-q" class="ts-q"></h2>
+    <div id="ts-slots" class="ts-slots" role="img"></div>
+    <p id="ts-msg" class="bridge-msg" style="text-align: center" aria-live="polite"></p>
+    <form id="ts-form" class="bridge-form" autocomplete="off">
+      <label for="ts-guess">Your answer (<span id="ts-len"></span> letters, starts with <span id="ts-first"></span>)</label>
+      <input id="ts-guess" type="text" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="20">
+      <div class="bridge-buttons">
+        <button type="button" id="ts-hint" class="btn btn-outline-light">Hint</button>
+        <button type="submit" class="btn btn-coral">Check</button>
+      </div>
+    </form>
+  </section>
+  <section id="ts-end" class="dp-panel dp-end" hidden>
+    <h2>Chain complete</h2>
+    <p id="ts-summary"></p>
+    <button type="button" id="ts-share" class="btn btn-coral">Share result</button>
+  </section>
+  <section class="solved"><p class="bridge-label">Today's chain</p><ol id="ts-chain" class="ts-chain"></ol></section>
+  <details class="how"><summary>How to play</summary><p>Answer five trivia questions in a row. The last letter of each answer is the first letter of the next one, so EGYPT leads to an answer that starts with T. A hint reveals one more letter. Everyone gets the same chain each day.</p></details>
+</main>
+""", ['/play/tailspin/schedule.js', '/play/tailspin/tailspin.js'])
+
+game('iceslide', 'Ice Slide', 'Daily sliding puzzle', 'Slide SSG Seale across the ice and grab every fish in as few slides as you can.', """
+<main class="bridge-wrap">
+  <div class="bridge-top"><h1>Ice Slide</h1><p id="is-date" class="bridge-date"></p></div>
+  <section class="dp-panel">
+    <p class="bridge-help">Grab all four fish. SSG Seale keeps sliding until a rock or the edge gets in the way.</p>
+    <div class="is-stats"><span id="is-moves"></span><span id="is-fish"></span><span id="is-target"></span></div>
+    <div id="is-grid" class="is-grid" role="img"></div>
+    <p id="is-msg" class="sr-only" aria-live="polite"></p>
+  </section>
+  <section id="is-end" class="dp-panel dp-end" hidden>
+    <h2 id="is-title"></h2>
+    <p id="is-summary"></p>
+    <div class="dp-row"><button type="button" id="is-share" class="btn btn-coral">Share result</button><button type="button" id="is-again" class="btn btn-outline-light">Try for fewer</button></div>
+  </section>
+  <div id="is-pad" class="is-pad" role="group" aria-label="Slide the seal">
+    <button type="button" data-dir="up" aria-label="Slide up">&#8593;</button>
+    <button type="button" data-dir="left" aria-label="Slide left">&#8592;</button>
+    <button type="button" data-dir="down" aria-label="Slide down">&#8595;</button>
+    <button type="button" data-dir="right" aria-label="Slide right">&#8594;</button>
+  </div>
+  <div class="dp-row"><button type="button" id="is-undo" class="btn btn-outline-light">Undo</button><button type="button" id="is-reset" class="btn btn-outline-light">Start over</button></div>
+  <details class="how"><summary>How to play</summary><p>Swipe the ice, tap the arrows or use your arrow keys. The seal slides until a rock or the edge stops the slide, and picks up any fish along the way. Every board can be solved, and the best possible number of slides is shown up top. Weekend boards take longer.</p></details>
+</main>
+""", ['/play/iceslide/iceslide.js'])
+
+game('tenfold', 'Tenfold', 'Daily number puzzle', 'Split the whole board into groups that each add up to 10. A new board every day.', """
+<main class="bridge-wrap">
+  <div class="bridge-top"><h1>Tenfold</h1><p id="tf-date" class="bridge-date"></p></div>
+  <section class="dp-panel">
+    <p class="bridge-help">Drag across touching numbers that add up to 10. Use every square.</p>
+    <p id="tf-sum" class="tf-sum"></p>
+    <div id="tf-grid" class="tf-grid" role="group" aria-label="Number board"></div>
+    <p id="tf-msg" class="bridge-msg tf-msg" aria-live="polite"></p>
+    <div id="tf-tools" class="dp-row"><button type="button" id="tf-reset" class="btn btn-outline-light">Start over</button><button type="button" id="tf-hint" class="btn btn-outline-light">Hint</button></div>
+  </section>
+  <section id="tf-end" class="dp-panel dp-end" hidden>
+    <h2>Tens across the board</h2>
+    <p id="tf-summary"></p>
+    <button type="button" id="tf-share" class="btn btn-coral">Share result</button>
+  </section>
+  <details class="how"><summary>How to play</summary><p>Drag or tap squares that touch side to side or up and down. When they reach exactly 10, the group locks in. Making tens is easy, but leaving no strays is the trick. Tap a finished group to break it up. You get three hints a day, and any split that uses every square wins.</p></details>
+</main>
+""", ['/play/tenfold/tenfold.js'])
+
+game('crossword', 'Crossword', 'Small, medium and large, daily', 'Three new crosswords every day: a small one for a coffee break, plus a medium and a large.', """
+<main class="bridge-wrap cw-wrap">
+  <div class="bridge-top"><h1>Crossword</h1><p id="cw-date" class="bridge-date"></p></div>
+  <div id="cw-sizes" class="cw-sizes" role="group" aria-label="Crossword size"><button type="button" data-size="s">Small</button><button type="button" data-size="m">Medium</button><button type="button" data-size="l">Large</button></div>
+  <div class="cw-layout">
+    <div class="cw-main">
+      <div id="cw-grid" class="cw-grid" role="group" aria-label="Crossword grid"></div>
+      <section id="cw-play" class="cw-main">
+        <div class="cw-bar"><button type="button" id="cw-prev" aria-label="Previous clue">&#8249;</button><p id="cw-clue" aria-live="polite"></p><button type="button" id="cw-next" aria-label="Next clue">&#8250;</button></div>
+        <div id="cw-keys" class="dc-keys" role="group" aria-label="Keyboard"></div>
+        <p id="cw-msg" class="bridge-msg tf-msg" aria-live="polite"></p>
+        <div class="dp-row"><button type="button" id="cw-check" class="btn btn-outline-light">Check</button><button type="button" id="cw-hint" class="btn btn-outline-light">Reveal letter</button></div>
+      </section>
+      <section id="cw-end" class="dp-panel dp-end" hidden>
+        <h2 id="cw-title"></h2>
+        <p id="cw-summary"></p>
+        <button type="button" id="cw-share" class="btn btn-coral">Share result</button>
+      </section>
+    </div>
+    <div class="cw-clues"><section><h2>Across</h2><ol id="cw-across"></ol></section><section><h2>Down</h2><ol id="cw-down"></ol></section></div>
+  </div>
+  <details class="how"><summary>How to play</summary><p>Tap a square to start, and tap it again to switch between across and down. The number in brackets is the word's length. Check marks wrong letters, and Reveal letter fills one in. Each size saves on its own, and finishing any one of them keeps your streak.</p></details>
+</main>
+""", ['/play/crossword/schedule.js', '/play/crossword/crossword.js'],
+ css='<link rel="stylesheet" href="/play/bridge/bridge.css"><link rel="stylesheet" href="/play/decoded/decoded.css"><link rel="stylesheet" href="/play/shared/games.css">')
 
 # ---------- Handout card ----------
 CARD_ITEMS = [('board','Board prep','Flashcards, quizzes, creeds'),('nco','NCO resources','Regs, careers, Soldier care'),('cyber','Getting into cyber','Free labs, tools, certs')]

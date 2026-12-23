@@ -9,7 +9,11 @@
   var games = [
     { name: 'Bridge', key: 'ssgseale.bridge.v1', href: '/play/bridge/' },
     { name: 'Decoded', key: 'ssgseale.decoded.v1', href: '/play/decoded/' },
-    { name: 'Hot Seat', key: 'ssgseale.hotseat.v1', href: '/play/hotseat/' }
+    { name: 'Hot Seat', key: 'ssgseale.hotseat.v1', href: '/play/hotseat/' },
+    { name: 'Crossword', key: 'ssgseale.crossword.v1', href: '/play/crossword/' },
+    { name: 'Tailspin', key: 'ssgseale.tailspin.v1', href: '/play/tailspin/' },
+    { name: 'Ice Slide', key: 'ssgseale.iceslide.v1', href: '/play/iceslide/' },
+    { name: 'Tenfold', key: 'ssgseale.tenfold.v1', href: '/play/tenfold/' }
   ];
   var played = 0;
   games.forEach(function (g) {
@@ -29,5 +33,5 @@
     box.appendChild(a);
   });
   var lbl = document.getElementById('today-label');
-  if (lbl) lbl.textContent = played === 3 ? 'All three done today. Nice work.' : played + ' of 3 played today';
+  if (lbl) lbl.textContent = played === games.length ? 'All ' + games.length + ' done today. Nice work.' : played + ' of ' + games.length + ' played today';
 })();
