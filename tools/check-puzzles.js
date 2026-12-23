@@ -196,7 +196,76 @@ function checkDecoded() {
   if (ahead < 7) warn(`Decoded: only ${ahead} days queued ahead`);
 }
 
-for (const fn of [checkBridge, checkHotSeat, checkDecoded, checkBoardCards]) {
+// ---------- Tailspin ----------
+function checkTailspin() {
+  const sched = (load('play/tailspin/schedule.js') || {}).TAILSPIN_SCHEDULE;
+  if (!sched) return err('Tailspin: play/tailspin/schedule.js missing or empty');
+  const dates = Object.keys(sched);
+  if (dates.join() !== dates.slice().sort().join()) err('Tailspin: schedule dates are out of order');
+  for (const d of dates) {
+    if (!isDate(d)) { err(`Tailspin ${d}: bad date`); continue; }
+    const rows = sched[d];
+    if (!Array.isArray(rows) || rows.length !== 5) { err(`Tailspin ${d}: needs exactly 5 rows`); continue; }
+    if (new Set(rows.map((r) => r[0])).size !== 5) err(`Tailspin ${d}: same answer twice`);
+    rows.forEach(([ans, q], i) => {
+      if (!/^[A-Z]{3,12}$/.test(ans)) err(`Tailspin ${d} row ${i + 1}: answer must be one UPPERCASE word`);
+      if (!q) err(`Tailspin ${d} row ${i + 1}: no question`);
+      else if (new RegExp(`\\b${ans}\\b`, 'i').test(q)) err(`Tailspin ${d} row ${i + 1}: the question gives away ${ans}`);
+      if (i && rows[i - 1][0].slice(-1) !== ans[0]) err(`Tailspin ${d} row ${i + 1}: ${ans} doesn't start with the last letter of ${rows[i - 1][0]}`);
+    });
+  }
+  const ahead = queuedThrough(new Set(dates));
+  console.log(`Tailspin: ${dates.length} scheduled days, ${ahead} queued after ${today}`);
+  if (ahead < 7) warn(`Tailspin: only ${ahead} days queued ahead`);
+}
+
+// ---------- Crossword ----------
+function checkCrossword() {
+  const sched = (load('play/crossword/schedule.js') || {}).CROSSWORD_SCHEDULE;
+  if (!sched) return err('Crossword: play/crossword/schedule.js missing or empty');
+  const sizes = { s: [7, 7], m: [11, 14], l: [15, 24] }; // squares per side, fewest words
+  const dates = Object.keys(sched);
+  if (dates.join() !== dates.slice().sort().join()) err('Crossword: schedule dates are out of order');
+  for (const d of dates) {
+    if (!isDate(d)) { err(`Crossword ${d}: bad date`); continue; }
+    for (const [size, [n, fewest]] of Object.entries(sizes)) {
+      const where = `Crossword ${d} ${size}`;
+      const list = sched[d][size];
+      if (!Array.isArray(list) || list.length < fewest) { err(`${where}: needs at least ${fewest} words`); continue; }
+      if (new Set(list.map((e) => e[0])).size !== list.length) err(`${where}: same word twice`);
+      const grid = Array.from({ length: n }, () => Array(n).fill(' '));
+      for (const [w, r, c, down, clue] of list) {
+        if (!clue) err(`${where}: ${w} has no clue`);
+        else if (new RegExp(`\\b${w}\\b`, 'i').test(clue)) err(`${where}: the clue for ${w} gives it away`);
+        for (let i = 0; i < w.length; i++) {
+          const y = r + (down ? i : 0), x = c + (down ? 0 : i);
+          if (!(y >= 0 && x >= 0 && y < n && x < n)) { err(`${where}: ${w} runs off the grid`); break; }
+          if (grid[y][x] !== ' ' && grid[y][x] !== w[i]) err(`${where}: ${w} clashes at row ${y + 1} column ${x + 1}`);
+          grid[y][x] = w[i];
+        }
+      }
+      // Every run of two or more letters in the grid must be a listed word, and the reverse.
+      const runs = [];
+      const lines = [...grid.map((row) => row.join('')), ...grid[0].map((_, x) => grid.map((row) => row[x]).join(''))];
+      for (const line of lines) runs.push(...line.split(/ +/).filter((s) => s.length > 1));
+      if (runs.sort().join() !== list.map((e) => e[0]).sort().join()) err(`${where}: the grid makes words that aren't in the list`);
+      // All squares must connect.
+      const start = [list[0][1], list[0][2]], seen = new Set([start.join()]), queue = [start];
+      while (queue.length) {
+        const [y, x] = queue.pop();
+        for (const [a, b] of [[y + 1, x], [y - 1, x], [y, x + 1], [y, x - 1]]) {
+          if ((grid[a] || [])[b] && grid[a][b] !== ' ' && !seen.has(a + ',' + b)) { seen.add(a + ',' + b); queue.push([a, b]); }
+        }
+      }
+      if (seen.size !== grid.flat().filter((ch) => ch !== ' ').length) err(`${where}: the grid is in separate pieces`);
+    }
+  }
+  const ahead = queuedThrough(new Set(dates));
+  console.log(`Crossword: ${dates.length} scheduled days, ${ahead} queued after ${today}`);
+  if (ahead < 7) warn(`Crossword: only ${ahead} days queued ahead`);
+}
+
+for (const fn of [checkBridge, checkHotSeat, checkDecoded, checkTailspin, checkCrossword, checkBoardCards]) {
   try { fn(); } catch (e) { err(`${fn.name}: could not read files: ${e.message}`); }
 }
 for (const w of warnings) console.log('WARN  ' + w);

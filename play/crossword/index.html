@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crossword | Small, medium and large, daily | SSG Seale</title>
+<meta name="description" content="Three new crosswords every day: a small one for a coffee break, plus a medium and a large.">
+<meta property="og:title" content="Crossword | Small, medium and large, daily | SSG Seale">
+<meta property="og:description" content="Three new crosswords every day: a small one for a coffee break, plus a medium and a large.">
+<link rel="canonical" href="https://ssgseale.com/play/crossword/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SSG Seale">
+<meta property="og:url" content="https://ssgseale.com/play/crossword/">
+<meta property="og:image" content="https://ssgseale.com/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SSG Seale badge: a seal in a beret, with the words Board prep, NCO and cyber resources, plus daily puzzles">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F2430">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/play/bridge/bridge.css"><link rel="stylesheet" href="/play/decoded/decoded.css"><link rel="stylesheet" href="/play/shared/games.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/ssg-seale-plain.svg" alt="" width="40" height="40">SSG Seale</a>
+    <nav class="site-nav" aria-label="Main"><a href="/board/">Board prep</a><a href="/nco/">NCO</a><a href="/cyber/">Cyber</a><a href="/journal/">Journal</a><a href="/#play" aria-current="page">Puzzles</a><a href="/about/">Contact</a></nav>
+  </div>
+</header>
+
+<main id="main" class="bridge-wrap cw-wrap">
+  <div class="bridge-top"><h1>Crossword</h1><p id="cw-date" class="bridge-date"></p></div>
+  <div id="cw-sizes" class="cw-sizes" role="group" aria-label="Crossword size"><button type="button" data-size="s">Small</button><button type="button" data-size="m">Medium</button><button type="button" data-size="l">Large</button></div>
+  <div class="cw-layout">
+    <div class="cw-main">
+      <div id="cw-grid" class="cw-grid" role="group" aria-label="Crossword grid"></div>
+      <section id="cw-play" class="cw-main">
+        <div class="cw-bar"><button type="button" id="cw-prev" aria-label="Previous clue">&#8249;</button><p id="cw-clue" aria-live="polite"></p><button type="button" id="cw-next" aria-label="Next clue">&#8250;</button></div>
+        <div id="cw-keys" class="dc-keys" role="group" aria-label="Keyboard"></div>
+        <p id="cw-msg" class="bridge-msg tf-msg" aria-live="polite"></p>
+        <div class="dp-row"><button type="button" id="cw-check" class="btn btn-outline-light">Check</button><button type="button" id="cw-hint" class="btn btn-outline-light">Reveal letter</button></div>
+      </section>
+      <section id="cw-end" class="dp-panel dp-end" hidden>
+        <h2 id="cw-title"></h2>
+        <p id="cw-summary"></p>
+        <button type="button" id="cw-share" class="btn btn-coral">Share result</button>
+      </section>
+    </div>
+    <div class="cw-clues"><section><h2>Across</h2><ol id="cw-across"></ol></section><section><h2>Down</h2><ol id="cw-down"></ol></section></div>
+  </div>
+  <details class="how"><summary>How to play</summary><p>Tap a square to start, and tap it again to switch between across and down. The number in brackets is the word's length. Check marks wrong letters, and Reveal letter fills one in. Each size saves on its own, and finishing any one of them keeps your streak.</p></details>
+</main>
+<script src="/play/shared/daily.js"></script>
+<script src="/play/crossword/schedule.js"></script>
+<script src="/play/crossword/crossword.js"></script>
+
+<footer class="site-footer">
+  <div class="wrap"><span>Run by Shelby. A personal site, not affiliated with or endorsed by the U.S. Army.<br><small class="privacy">This site counts visits with <a href="https://www.goatcounter.com/help/privacy" rel="noopener">GoatCounter</a>: no cookies, no tracking across sites, and no personal information collected.</small></span><a href="/about/#suggest">Suggest a link</a></div>
+</footer>
+<script src="/assets/contact.js"></script>
+<script data-goatcounter="https://bhelbee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

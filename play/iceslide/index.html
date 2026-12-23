@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ice Slide | Daily sliding puzzle | SSG Seale</title>
+<meta name="description" content="Slide SSG Seale across the ice and grab every fish in as few slides as you can.">
+<meta property="og:title" content="Ice Slide | Daily sliding puzzle | SSG Seale">
+<meta property="og:description" content="Slide SSG Seale across the ice and grab every fish in as few slides as you can.">
+<link rel="canonical" href="https://ssgseale.com/play/iceslide/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SSG Seale">
+<meta property="og:url" content="https://ssgseale.com/play/iceslide/">
+<meta property="og:image" content="https://ssgseale.com/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SSG Seale badge: a seal in a beret, with the words Board prep, NCO and cyber resources, plus daily puzzles">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F2430">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/play/bridge/bridge.css"><link rel="stylesheet" href="/play/shared/games.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/ssg-seale-plain.svg" alt="" width="40" height="40">SSG Seale</a>
+    <nav class="site-nav" aria-label="Main"><a href="/board/">Board prep</a><a href="/nco/">NCO</a><a href="/cyber/">Cyber</a><a href="/journal/">Journal</a><a href="/#play" aria-current="page">Puzzles</a><a href="/about/">Contact</a></nav>
+  </div>
+</header>
+
+<main id="main" class="bridge-wrap">
+  <div class="bridge-top"><h1>Ice Slide</h1><p id="is-date" class="bridge-date"></p></div>
+  <section class="dp-panel">
+    <p class="bridge-help">Grab all four fish. SSG Seale keeps sliding until a rock or the edge gets in the way.</p>
+    <div class="is-stats"><span id="is-moves"></span><span id="is-fish"></span><span id="is-target"></span></div>
+    <div id="is-grid" class="is-grid" role="img"></div>
+    <p id="is-msg" class="sr-only" aria-live="polite"></p>
+  </section>
+  <section id="is-end" class="dp-panel dp-end" hidden>
+    <h2 id="is-title"></h2>
+    <p id="is-summary"></p>
+    <div class="dp-row"><button type="button" id="is-share" class="btn btn-coral">Share result</button><button type="button" id="is-again" class="btn btn-outline-light">Try for fewer</button></div>
+  </section>
+  <div id="is-pad" class="is-pad" role="group" aria-label="Slide the seal">
+    <button type="button" data-dir="up" aria-label="Slide up">&#8593;</button>
+    <button type="button" data-dir="left" aria-label="Slide left">&#8592;</button>
+    <button type="button" data-dir="down" aria-label="Slide down">&#8595;</button>
+    <button type="button" data-dir="right" aria-label="Slide right">&#8594;</button>
+  </div>
+  <div class="dp-row"><button type="button" id="is-undo" class="btn btn-outline-light">Undo</button><button type="button" id="is-reset" class="btn btn-outline-light">Start over</button></div>
+  <details class="how"><summary>How to play</summary><p>Swipe the ice, tap the arrows or use your arrow keys. The seal slides until a rock or the edge stops the slide, and picks up any fish along the way. Every board can be solved, and the best possible number of slides is shown up top. Weekend boards take longer.</p></details>
+</main>
+<script src="/play/shared/daily.js"></script>
+<script src="/play/iceslide/iceslide.js"></script>
+
+<footer class="site-footer">
+  <div class="wrap"><span>Run by Shelby. A personal site, not affiliated with or endorsed by the U.S. Army.<br><small class="privacy">This site counts visits with <a href="https://www.goatcounter.com/help/privacy" rel="noopener">GoatCounter</a>: no cookies, no tracking across sites, and no personal information collected.</small></span><a href="/about/#suggest">Suggest a link</a></div>
+</footer>
+<script src="/assets/contact.js"></script>
+<script data-goatcounter="https://bhelbee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

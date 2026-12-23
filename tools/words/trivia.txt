@@ -1,0 +1,216 @@
+# Tailspin questions, one per line: ANSWER | question
+# One word, letters only. Stable facts with one clear answer. Also used as crossword clues.
+AMAZON | Largest rainforest on Earth
+ANTARCTICA | Coldest continent
+ARMSTRONG | Last name of the first person on the moon
+ATLANTIC | Ocean between North America and Europe
+AUSTRALIA | Country that is also a continent
+AVOCADO | Main ingredient in guacamole
+APOLLO | NASA program that landed people on the moon
+ALASKA | Largest US state by area
+ANKLE | Joint between the foot and the leg
+ACORN | Nut that grows into an oak tree
+ADELE | Singer of "Rolling in the Deep"
+AORTA | Largest artery in the human body
+EVEREST | Tallest mountain above sea level
+EINSTEIN | Physicist behind E = mc²
+EAGLE | Bald bird on the Great Seal of the United States
+ELEPHANT | Largest land animal
+EGYPT | Country where you'll find the Great Pyramid of Giza
+ECLIPSE | What happens when the moon blocks the sun
+EIGHT | Number of legs on a spider
+ENAMEL | Hardest substance in the human body
+EQUATOR | Imaginary line around the middle of the Earth
+ELVIS | First name of the singer called the King of Rock and Roll
+EMERALD | Green birthstone for May
+ELEVEN | Players per side on a soccer field
+ECHO | Sound that bounces back to you
+ENGLAND | Country whose capital is London
+ESPRESSO | Strong coffee shot at the base of a latte
+NEPTUNE | Farthest planet from the sun
+NILE | River that runs through Cairo
+NITROGEN | Gas that makes up most of the air we breathe
+NOVEMBER | Month of Thanksgiving in the United States
+NORWAY | Country whose capital is Oslo
+NEVADA | State that is home to Las Vegas
+NINE | Players a baseball team has in the field
+NAPOLEON | French emperor defeated at Waterloo
+NEMO | Clownfish lost in a 2003 Pixar movie
+NICKEL | US coin worth five cents
+NECTAR | Sweet liquid bees collect from flowers
+TEXAS | The Lone Star State
+TITANIC | Ship that hit an iceberg in 1912
+TOKYO | Capital of Japan
+TIGER | Largest of the big cats
+THOR | Norse god of thunder
+TOMATO | Main ingredient in ketchup
+TELESCOPE | Tool astronomers use to see distant stars
+TENNIS | Sport played at Wimbledon
+TUNGSTEN | Metal with the chemical symbol W
+TORNADO | Spinning storm measured on the Enhanced Fujita scale
+TRIANGLE | Shape with three sides
+TWELVE | How many are in a dozen
+TIBIA | Medical name for the shinbone
+THAILAND | Country whose capital is Bangkok
+TULIP | Flower behind a famous 1630s Dutch price craze
+TADPOLE | Baby frog
+ROME | City that is home to the Colosseum
+RUSSIA | Largest country by area
+RHINO | Horned African animal, for short
+RUBY | Red birthstone for July
+RETINA | Light-sensing layer at the back of the eye
+ROBIN | Batman's sidekick
+RAVEN | Bird that says "Nevermore" in a Poe poem
+ROOSEVELT | President the teddy bear is named after
+RAINBOW | Arc of colors after a storm
+REINDEER | Animals that pull Santa's sleigh
+ROMEO | Juliet's love
+RABBIT | Animal that lives in a warren
+RADIUS | Distance from a circle's center to its edge
+OXYGEN | Gas with the chemical symbol O
+OCTOPUS | Sea animal with eight arms and three hearts
+OHIO | State whose capital is Columbus
+OCTAGON | Shape of a stop sign
+OSLO | Capital of Norway
+OTTAWA | Capital of Canada
+OSTRICH | Largest living bird
+ONION | Vegetable that makes you cry when you cut it
+OLIVE | Fruit pressed to make a common cooking oil
+ORIGAMI | Japanese art of paper folding
+ORCA | Animal also called the killer whale
+OREGON | State that is home to Crater Lake
+ORION | Constellation known for its three-star belt
+SATURN | Planet best known for its rings
+SHARK | Fish at the center of the movie Jaws
+SAHARA | Largest hot desert in the world
+SEVEN | Number of continents
+SHAKESPEARE | Playwright who wrote Hamlet
+SPAIN | Country whose capital is Madrid
+SILVER | Metal with the chemical symbol Ag
+SWITZERLAND | Country whose capital is Bern
+SEAHORSE | Fish whose males carry the babies
+SPIDER | Eight-legged animal that spins webs
+SUSHI | Japanese dish of vinegared rice, often with raw fish
+SKULL | Bones that protect your brain
+SIMBA | Main character in The Lion King
+SODIUM | Element that joins chlorine to make table salt
+SEATTLE | City that is home to the Space Needle
+SHERLOCK | First name of the detective at 221B Baker Street
+SAXOPHONE | Brass-bodied woodwind common in jazz
+YEAST | It makes bread rise
+YELLOWSTONE | First US national park
+YEN | Currency of Japan
+YODA | Small green Jedi Master
+YOLK | Yellow part of an egg
+YOSEMITE | National park where you'll find El Capitan
+YANKEES | Baseball team that plays in the Bronx
+YUKON | Canadian territory of the Klondike Gold Rush
+DOLPHIN | Smart sea mammal that uses clicks to find fish
+DENMARK | Country where LEGO was invented
+DIAMOND | Hardest natural mineral
+DENVER | The Mile High City
+DOROTHY | Girl who follows the Yellow Brick Road
+DRACULA | Bram Stoker's famous vampire
+DELAWARE | First state to ratify the Constitution
+DUBLIN | Capital of Ireland
+DARWIN | Naturalist who wrote On the Origin of Species
+DALLAS | Texas city where the Cowboys get their name
+DECADE | Ten years
+LINCOLN | President on the penny
+LONDON | City that is home to Big Ben
+LIVER | Largest organ inside the human body
+LIMA | Capital of Peru
+LAVA | Melted rock that has reached the surface
+LION | Cat that lives in a pride
+LOBSTER | Shellfish Maine is famous for
+LOUVRE | Paris museum that holds the Mona Lisa
+LEGO | Toy brand famous for plastic bricks
+LUKE | Darth Vader's son
+INSULIN | Hormone that lowers blood sugar
+IGLOO | Dome-shaped house made of snow
+ICELAND | Country whose capital is Reykjavik
+ITALY | Country shaped like a boot
+IRIS | Colored part of the eye
+INDIA | Country that is home to the Taj Mahal
+IDAHO | State famous for potatoes
+IRON | Metal with the chemical symbol Fe
+ICARUS | Greek myth character who flew too close to the sun
+HAWAII | Newest US state
+HYDROGEN | Lightest element
+HELIUM | Gas that makes party balloons float
+HEART | Organ that pumps blood
+HONEY | Sweet food made by bees
+HUMMINGBIRD | Tiny bird that can fly backward
+HOCKEY | Sport whose champions win the Stanley Cup
+HAMLET | Shakespeare prince who says "To be, or not to be"
+HOUSTON | City that is home to NASA's mission control
+HEXAGON | Shape of a honeycomb cell
+HAMILTON | Founding Father on the ten-dollar bill
+GRAVITY | Force that keeps your feet on the ground
+GREENLAND | Largest island in the world
+GIRAFFE | Tallest animal
+GOLD | Metal with the chemical symbol Au
+GUITAR | Instrument that usually has six strings
+GERMANY | Country whose capital is Berlin
+GARLIC | Food said to keep vampires away
+GREECE | Country whose capital is Athens
+GALILEO | Astronomer who discovered Jupiter's four largest moons
+KANGAROO | Hopping animal with a pouch
+KENYA | Country whose capital is Nairobi
+KOALA | Australian animal that eats eucalyptus leaves
+KILIMANJARO | Tallest mountain in Africa
+KNEE | Joint protected by the patella
+KIWI | Flightless bird of New Zealand
+MERCURY | Closest planet to the sun
+MARS | The Red Planet
+MOZART | Composer of The Magic Flute
+MADRID | Capital of Spain
+MAINE | State that is home to Acadia National Park
+MICHELANGELO | Artist who painted the Sistine Chapel ceiling
+MARATHON | Race that is 26.2 miles long
+MOSQUITO | Insect that spreads malaria
+MEXICO | Country directly south of Texas
+MAGMA | Melted rock while it is still underground
+PACIFIC | Largest ocean
+PENGUIN | Bird that swims but can't fly, common in Antarctica
+PARIS | City that is home to the Eiffel Tower
+PANDA | Black and white bear that eats bamboo
+PLUTO | It was reclassified as a dwarf planet in 2006
+PIANO | Instrument with 88 keys
+POLAND | Country whose capital is Warsaw
+PICASSO | Spanish painter of Guernica
+PENICILLIN | Antibiotic Alexander Fleming discovered from mold
+PERU | Country that is home to Machu Picchu
+CHEETAH | Fastest land animal
+CANADA | Country with a maple leaf on its flag
+CALCIUM | Mineral in milk that builds strong bones
+CAIRO | Capital of Egypt
+CHESS | Game that ends with checkmate
+CALIFORNIA | State that is home to Hollywood
+CHICAGO | The Windy City
+CARBON | Element that diamonds are made of
+CACTUS | Desert plant covered in spines
+COLORADO | River that carved the Grand Canyon
+CLEOPATRA | Queen of Egypt who loved Mark Antony
+BRAZIL | Largest country in South America
+BEETHOVEN | Composer who kept writing music after losing his hearing
+BAMBOO | Fast-growing grass that pandas eat
+BOSTON | City where colonists dumped tea into the harbor
+BATMAN | Superhero who protects Gotham City
+FRANCE | Country that gave the US the Statue of Liberty
+FEMUR | Longest bone in the human body
+FLORIDA | The Sunshine State
+FLAMINGO | Pink bird that stands on one leg
+JUPITER | Largest planet in the solar system
+JAPAN | Country known as the Land of the Rising Sun
+JAMAICA | Island country where reggae began
+VENUS | Hottest planet in the solar system
+VENICE | Italian city with canals for streets
+VIOLIN | Smallest instrument in the string quartet
+VATICAN | Smallest country in the world, ____ City
+WASHINGTON | First US president
+WALRUS | Arctic animal with long tusks
+URANUS | Planet that spins on its side
+UTAH | State whose capital is Salt Lake City
+UKULELE | Small four-string guitar linked with Hawaii
+UNICORN | Mythical horse with one horn

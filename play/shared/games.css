@@ -1,0 +1,75 @@
+/* Tailspin, Ice Slide, Tenfold and Crossword (loads after bridge.css) */
+.dp-panel { display: flex; flex-direction: column; gap: 16px; }
+.dp-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.dp-row .btn { min-height: 44px; padding: 8px 18px; }
+.dp-row .btn:disabled { opacity: .45; cursor: default; }
+.dp-end { align-items: center; text-align: center; }
+.dp-end h2 { font-size: 28px; }
+.dp-end p { color: #CFD2DA; }
+
+/* Tailspin */
+.ts-q { font-family: var(--display); font-size: 24px; line-height: 1.3; font-weight: 600; text-align: center; }
+.ts-slots { display: flex; gap: 5px; justify-content: center; }
+.ts-slots span { flex: 1 1 0; max-width: 38px; height: 44px; border-radius: 6px; background: #2A3040; border-bottom: 3px solid #4A5163; display: flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 700; font-size: 20px; }
+.ts-slots .on { background: #FAF8F4; color: #1F2430; border-color: #E9A38F; }
+.ts-chain { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.ts-chain li { background: #2A3040; border-radius: 8px; padding: 10px 12px; font-family: var(--display); font-weight: 500; letter-spacing: .06em; }
+.ts-chain b { color: #1F2430; background: #E9A38F; border-radius: 4px; padding: 1px 6px; margin-left: 2px; }
+
+/* Ice Slide */
+.is-stats { display: flex; justify-content: space-between; gap: 8px; color: #CFD2DA; font-size: 14px; font-variant-numeric: tabular-nums; }
+.is-grid { position: relative; display: grid; grid-template-columns: repeat(8, 1fr); background: #DCEBF2; border-radius: 12px; overflow: hidden; touch-action: none; user-select: none; }
+.is-cell { aspect-ratio: 1; box-shadow: inset 0 0 0 .5px #B9D2DF; padding: 14%; }
+.is-cell.rock { background: radial-gradient(circle at 35% 30%, #7C869B 0 20%, #596279 21% 60%, #3F475B 61%); background-clip: content-box; padding: 7%; }
+.is-fish { width: 100%; height: 100%; display: block; }
+.is-cell.got .is-fish { visibility: hidden; }
+.is-seal { position: absolute; left: 0; top: 0; width: 12.5%; height: 12.5%; padding: 2px; transition: transform .2s ease-out; pointer-events: none; }
+.is-pad { display: grid; grid-template-columns: repeat(3, 60px); gap: 6px; justify-content: center; }
+.is-pad button { height: 52px; border: 0; border-radius: 10px; background: #4A5163; color: #FAF8F4; font-size: 22px; cursor: pointer; }
+.is-pad [data-dir="up"] { grid-column: 2; }
+.is-pad [data-dir="left"] { grid-column: 1; }
+
+/* Tenfold */
+.tf-grid { display: grid; grid-template-columns: repeat(5, 1fr); width: 100%; max-width: 360px; margin: 0 auto; touch-action: none; grid-auto-rows: clamp(60px, 18vw, 72px); user-select: none; -webkit-user-select: none; }
+.tf-cell { margin: 3px; border: 0; border-radius: 12px; background: #2A3040; color: #FAF8F4; font-family: var(--display); font-size: 26px; font-weight: 700; cursor: pointer; padding: 0; }
+.tf-cell.grouped { color: #1F2430; }
+.tf-cell.sel { background: #FAF8F4; color: #1F2430; }
+.tf-cell.jt { margin-top: 0; border-top-left-radius: 0; border-top-right-radius: 0; }
+.tf-cell.jb { margin-bottom: 0; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.tf-cell.jl { margin-left: 0; border-top-left-radius: 0; border-bottom-left-radius: 0; }
+.tf-cell.jr { margin-right: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.tf-sum { text-align: center; font-family: var(--display); font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.tf-msg { text-align: center; }
+
+/* Crossword */
+.cw-wrap { max-width: 980px; }
+.cw-sizes { display: flex; gap: 6px; background: #2A3040; border-radius: 999px; padding: 4px; align-self: center; }
+.cw-sizes button { font: inherit; font-weight: 600; font-size: 15px; min-height: 44px; padding: 8px 18px; border: 0; border-radius: 999px; background: transparent; color: #FAF8F4; cursor: pointer; }
+.cw-sizes button[aria-pressed="true"] { background: #FAF8F4; color: #1F2430; }
+.cw-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.cw-main { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.cw-grid { display: grid; grid-template-columns: repeat(var(--n), 1fr); gap: 1px; width: 100%; margin: 0 auto; container-type: inline-size; }
+.cw-s { max-width: 340px; } .cw-m { max-width: 460px; } .cw-l { max-width: 560px; }
+.cw-cell { position: relative; aspect-ratio: 1; min-width: 0; padding: 0; border: 0; border-radius: 2px; background: #FAF8F4; color: #1F2430; cursor: pointer; }
+.bridge-wrap .cw-cell:focus-visible { outline: none; } /* the coral square shows the cursor */
+.cw-cell i { position: absolute; left: 6%; top: 3%; font: 600 calc(26cqw / var(--n)) / 1 var(--body); }
+.cw-cell b { position: absolute; inset: 22% 0 0; display: flex; align-items: center; justify-content: center; font: 700 calc(58cqw / var(--n)) / 1 var(--display); }
+.cw-cell.word { background: #F6D5CB; }
+.cw-cell.sel { background: #E9A38F; }
+.cw-cell.wrong b { color: #A8432F; text-decoration: line-through; }
+.cw-bar { display: flex; align-items: center; gap: 8px; background: #2A3040; border-radius: 10px; min-height: 60px; }
+.cw-bar p { flex: 1; font-weight: 600; font-size: 15px; line-height: 1.35; text-align: center; padding: 6px 0; }
+.cw-bar button { font-size: 22px; width: 44px; align-self: stretch; border: 0; background: transparent; color: #E9A38F; cursor: pointer; }
+.cw-clues { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; align-content: start; }
+.cw-clues h2 { font-size: 18px; margin-bottom: 8px; }
+.cw-clues ol { list-style: none; margin: 0; padding: 0; }
+.cw-clues button { font: inherit; font-size: 15px; width: 100%; display: flex; gap: 10px; text-align: left; border: 0; border-radius: 6px; background: transparent; color: #FAF8F4; padding: 8px; cursor: pointer; }
+.bridge-wrap .cw-clues button:focus-visible { outline-offset: -3px; }
+.cw-clues button b { min-width: 20px; color: #E9A38F; }
+.cw-clues button.on { background: #3A4256; }
+.cw-clues button.full { color: #A9AFBD; }
+@media (min-width: 860px) {
+  .cw-layout { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+  .cw-clues { max-height: 760px; overflow-y: auto; }
+}
+@media (prefers-reduced-motion: reduce) { .is-seal { transition: none; } }
