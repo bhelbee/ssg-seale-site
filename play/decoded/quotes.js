@@ -46,5 +46,13 @@ window.DECODED_BANK = [
   { id: 'dq042', q: 'Hitch your wagon to a star.', a: 'Ralph Waldo Emerson' },
   { id: 'dq043', q: 'A thing of beauty is a joy for ever.', a: 'John Keats' },
   { id: 'dq044', q: 'This above all: to thine own self be true.', a: 'William Shakespeare' },
-  { id: 'dq045', q: 'All that glisters is not gold.', a: 'William Shakespeare' }
+  { id: 'dq045', q: 'All that glisters is not gold.', a: 'William Shakespeare' },
+  { id: 'dq046', q: 'If Winter comes, can Spring be far behind?', a: 'Percy Bysshe Shelley' },
+  { id: 'dq047', q: 'There is no frigate like a book to take us lands away.', a: 'Emily Dickinson' },
+  { id: 'dq048', q: 'Nothing great was ever achieved without enthusiasm.', a: 'Ralph Waldo Emerson' },
+  { id: 'dq049', q: 'I can resist everything except temptation.', a: 'Oscar Wilde' },
+  { id: 'dq050', q: "I'm not afraid of storms, for I'm learning how to sail my ship.", a: 'Louisa May Alcott' },
+  { id: 'dq051', q: 'A kindness is never wasted.', a: 'Aesop' },
+  { id: 'dq052', q: "All the world's a stage, and all the men and women merely players.", a: 'William Shakespeare' },
+  { id: 'dq053', q: 'We are all in the gutter, but some of us are looking at the stars.', a: 'Oscar Wilde' }
 ];

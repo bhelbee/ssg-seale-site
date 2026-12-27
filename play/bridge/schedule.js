@@ -20,5 +20,12 @@ window.BRIDGE_SCHEDULE = {
   "2026-12-31": [["PAN", "CAKE", "WALK"], ["SNOW", "MAN", "HOLE"], ["JUNK", "YARD", "STICK"], ["FLASH", "LIGHT", "HOUSE"], ["BLUE", "PRINT", "OUT"]],
   "2027-01-01": [["BUTTER", "FLY", "WHEEL"], ["SUN", "SET", "BACK"], ["PASS", "PORT", "HOLE"], ["SNOW", "SHOE", "LACE"], ["TOUCH", "STONE", "WALL"]],
   "2027-01-02": [["NEWS", "PAPER", "BACK"], ["HOME", "WORK", "SHOP"], ["SWEAT", "SHIRT", "TAIL"], ["GOLD", "FISH", "BOWL"], ["FOOT", "BRIDGE", "WORK"]],
-  "2027-01-03": [["TEA", "POT", "LUCK"], ["DAY", "DREAM", "LAND"], ["UP", "TOWN", "HOUSE"], ["HIGH", "WAY", "SIDE"], ["WHIRL", "POOL", "SIDE"]]
+  "2027-01-03": [["TEA", "POT", "LUCK"], ["DAY", "DREAM", "LAND"], ["UP", "TOWN", "HOUSE"], ["HIGH", "WAY", "SIDE"], ["WHIRL", "POOL", "SIDE"]],
+  "2027-01-04": [["HONEY", "MOON", "LIGHT"], ["EAR", "DRUM", "STICK"], ["BED", "SPREAD", "SHEET"], ["WIND", "PIPE", "LINE"], ["BROAD", "CAST", "AWAY"]],
+  "2027-01-05": [["RAIN", "WATER", "MELON"], ["POST", "CARD", "BOARD"], ["OFF", "SHORE", "LINE"], ["CHAIN", "SAW", "DUST"], ["HEDGE", "HOG", "WASH"]],
+  "2027-01-06": [["BATH", "ROOM", "MATE"], ["BARE", "FOOT", "PRINT"], ["PAY", "ROLL", "BACK"], ["HORSE", "POWER", "HOUSE"], ["BACK", "STAGE", "COACH"]],
+  "2027-01-07": [["BUTTER", "MILK", "MAN"], ["COW", "BOY", "FRIEND"], ["FINGER", "TIP", "TOE"], ["HEART", "BREAK", "DOWN"], ["WAR", "FARE", "WELL"]],
+  "2027-01-08": [["MAIL", "BOX", "CAR"], ["DOWN", "HILL", "TOP"], ["PIG", "PEN", "KNIFE"], ["WHIRL", "WIND", "MILL"], ["TURN", "KEY", "STONE"]],
+  "2027-01-09": [["EAR", "RING", "LEADER"], ["WRIST", "WATCH", "TOWER"], ["FIRE", "WOOD", "PECKER"], ["FARM", "LAND", "LORD"], ["BOOT", "LEG", "ROOM"]],
+  "2027-01-10": [["SCRAP", "BOOK", "SHELF"], ["EVER", "GREEN", "HOUSE"], ["SUN", "SCREEN", "PLAY"], ["BLACK", "JACK", "POT"], ["ARM", "PIT", "FALL"]]
 };

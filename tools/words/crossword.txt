@@ -425,3 +425,45 @@ ZEBRA | Striped animal
 ZERO | Nothing at all
 ZIPPER | Jacket closer
 ZOO | Place to see giraffes and lions
+ACID | Lemon juice is a mild one
+BEAD | Small piece on a necklace
+BOAT | It floats on a lake
+BOOK | It has a cover and pages
+BULB | It screws into a lamp
+CLAY | Potter's material
+CORK | Stopper in a bottle
+CUBE | Shape of a die
+DIAL | Round knob on an old radio
+DIME | Ten-cent coin
+DOLL | Toy that looks like a person
+FERN | Leafy plant that grows in shade
+FIST | Closed hand
+FOAM | Bubbles on top of a latte
+GIFT | Wrapped birthday surprise
+GOWN | Fancy long dress
+GULL | Bird that steals fries at the beach
+HAWK | Bird with sharp eyes and talons
+HEEL | Back of the foot
+HERB | Basil or mint, for example
+INCH | One twelfth of a foot
+KALE | Curly green in a salad
+LACE | It ties a shoe
+LIME | Small green citrus fruit
+LOAF | Whole bread before slicing
+MAZE | Puzzle of twisting paths
+MINT | Fresh flavor of toothpaste
+NAIL | You hit it with a hammer
+OPAL | October gem with flashes of color
+OVAL | Egg shape
+PALM | Inside of your hand
+PLUM | Purple fruit with a pit
+POEM | It often rhymes
+PURSE | Bag for a wallet and keys
+RICE | Grain in a burrito bowl
+ROBE | Cozy cover after a shower
+SILK | Smooth fabric made by worms
+STEAM | It rises from a hot shower
+SWORD | Knight's weapon
+TILE | Square on a bathroom floor
+VINE | Climbing plant
+WREATH | Round holiday door decoration

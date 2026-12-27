@@ -214,3 +214,18 @@ URANUS | Planet that spins on its side
 UTAH | State whose capital is Salt Lake City
 UKULELE | Small four-string guitar linked with Hawaii
 UNICORN | Mythical horse with one horn
+NEBRASKA | State whose capital is Lincoln
+EVERGLADES | Florida national park known for its wetlands and alligators
+TASMANIA | Island state of Australia
+NEWTON | Scientist who wrote the three laws of motion
+OCTAVE | Musical distance from one C to the next C
+ANUBIS | Egyptian god with the head of a jackal
+SWEDEN | Country whose capital is Stockholm
+ARGENTINA | Country whose capital is Buenos Aires
+KANSAS | Home state of the girl in The Wizard of Oz
+LISBON | Capital of Portugal
+HYENA | African animal known for its "laugh"
+NASHVILLE | Tennessee city known as Music City
+EDISON | Inventor of the phonograph
+HELSINKI | Capital of Finland
+VIENNA | Capital of Austria
